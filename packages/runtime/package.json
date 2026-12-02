@@ -23,7 +23,7 @@
     "@diffusionstudio/assets": "*",
     "@diffusionstudio/jsx": "*",
     "animejs": "^4.4.1",
-    "colord": "^2.9.3",
+    "colord": "^2.14.1",
     "koota": "^0.6.6",
     "mediabunny": "^1.32.2"
   },
